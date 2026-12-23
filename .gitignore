@@ -1,0 +1,5 @@
+/qw
+/data/
+*.log
+.DS_Store
+/member[123]/

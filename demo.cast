@@ -1,0 +1,11 @@
+{"version": 2, "width": 160, "height": 20, "title": "Queueweft failover drill"}
+[0, "o", "$ make demo\r\n"]
+[0.014712665986735374, "o", "go build -trimpath -o qw .\r\n"]
+[1.073584290978033, "o", "python3 lab.py\r\n"]
+[2.393299457995454, "o", "{\"Member\":1,\"Term\":1,\"Commit\":0,\"Base\":0,\"Ready\":0,\"Waiting\":0,\"Leased\":0,\"Leader\":false,\"RecentMajority\":false,\"Digest\":\"e2cd7ee0\"}\r\n"]
+[2.3933119579742197, "o", "{\"Member\":2,\"Term\":1,\"Commit\":0,\"Base\":0,\"Ready\":0,\"Waiting\":0,\"Leased\":0,\"Leader\":false,\"RecentMajority\":false,\"Digest\":\"e2cd7ee0\"}\r\n"]
+[2.393320290982956, "o", "{\"Member\":3,\"Term\":1,\"Commit\":1,\"Base\":0,\"Ready\":0,\"Waiting\":0,\"Leased\":0,\"Leader\":true,\"RecentMajority\":true,\"Digest\":\"e2cd7ee0\"}\r\n"]
+[3.4265225409762934, "o", "leader 3 -> 2 progress_ms 725.24\r\n"]
+[3.504229165992001, "o", "stale rejected, blockers ['transfer', 'rebuild', 'move'] would release ['rebuild']\r\n"]
+[4.735861207998823, "o", "snapshot installed, restart digest 5ea3fa1f minority refused\r\n"]
+[5.828581124980701, "o", "six concurrent claims, six unique grants, six identical retries\r\n"]
